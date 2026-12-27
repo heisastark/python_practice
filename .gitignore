@@ -1,0 +1,20 @@
+# Secrets / environment variables
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS metadata
+.DS_Store
